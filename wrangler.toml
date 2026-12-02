@@ -1,0 +1,8 @@
+name = "irfan-portfolio"
+pages_build_output_dir = "out"
+compatibility_date = "2026-11-01"
+
+# Secrets are NOT stored here. Set them in the Cloudflare dashboard or with:
+#   npx wrangler pages secret put RESEND_API_KEY
+#   npx wrangler pages secret put TURNSTILE_SECRET_KEY   (optional)
+# Plain vars (CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL) can be set in the dashboard too.

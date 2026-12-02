@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="Placeholder for LEADERSHIP &amp; FIELDWORK Frame 01">
+  <defs>
+    <pattern id="grid-industrial-lead-01" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.2" fill="#f0ede6" fill-opacity="0.16"/>
+    </pattern>
+    <radialGradient id="glow-industrial-lead-01" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#e11d3f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0a0a10" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="800" fill="#050507"/>
+  <rect width="1280" height="800" fill="url(#glow-industrial-lead-01)"/>
+  <rect width="1280" height="800" fill="url(#grid-industrial-lead-01)"/>
+
+  
+      <path d="M 220 610 L 310 340 L 560 260 L 740 370" fill="none" stroke="#f0ede6" stroke-opacity="0.5" stroke-width="14" stroke-linecap="square"/>
+      <path d="M 1020 610 L 920 360 L 760 310" fill="none" stroke="#f0ede6" stroke-opacity="0.35" stroke-width="12" stroke-linecap="square"/>
+      <circle cx="310" cy="340" r="20" fill="#050507" stroke="#e11d3f" stroke-width="3"/>
+      <circle cx="560" cy="260" r="24" fill="#050507" stroke="#e11d3f" stroke-width="3"/>
+      <circle cx="920" cy="360" r="18" fill="#050507" stroke="#4a82ff" stroke-width="3"/>
+      <line x1="140" y1="500" x2="1140" y2="500" stroke="#e11d3f" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="10 6"/>
+      <rect x="580" y="440" width="240" height="110" fill="#e11d3f" fill-opacity="0.09" stroke="#f0ede6" stroke-opacity="0.4" stroke-width="2"/>
+    
+
+  <!-- Clear diagonal and header PLACEHOLDER stamps -->
+  <g transform="translate(640 400) rotate(-12)">
+    <rect x="-240" y="-44" width="480" height="88" fill="#050507" fill-opacity="0.72" stroke="#e11d3f" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="10 6"/>
+    <text x="0" y="16" text-anchor="middle" font-family="monospace" font-size="48" font-weight="700" letter-spacing="10" fill="#f0ede6" fill-opacity="0.86">PLACEHOLDER</text>
+  </g>
+
+  
+  <text x="56" y="64" font-family="monospace" font-size="20" font-weight="700" letter-spacing="4" fill="#ff5a74">03 // LEADERSHIP &amp; FIELDWORK</text>
+  <text x="56" y="96" font-family="monospace" font-size="16" letter-spacing="2" fill="#c2c0c9">PLANT TOUR LOGISTICS ROUTE · FRAME 01</text>
+  
+</svg>

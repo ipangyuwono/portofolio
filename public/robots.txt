@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# A Sitemap line is added automatically at build time when NEXT_PUBLIC_SITE_URL is set (scripts/postbuild.mjs).

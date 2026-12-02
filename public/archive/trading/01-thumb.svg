@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Placeholder for MARKET DYNAMICS Frame 01">
+  <defs>
+    <pattern id="grid-trading-01" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.3" fill="#f0ede6" fill-opacity="0.16"/>
+    </pattern>
+    <radialGradient id="glow-trading-01" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#e11d3f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0a0a10" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="#050507"/>
+  <rect width="320" height="200" fill="url(#glow-trading-01)"/>
+  <rect width="320" height="200" fill="url(#grid-trading-01)"/>
+
+  
+      <rect x="40" y="50" width="230" height="27.5" fill="#e11d3f" fill-opacity="0.08" stroke="#e11d3f" stroke-opacity="0.32" stroke-width="0.4" stroke-dasharray="1.5 1"/>
+      <line x1="40" y1="117.5" x2="270" y2="117.5" stroke="#4a82ff" stroke-opacity="0.45" stroke-width="0.4"/>
+      
+            <line x1="55" y1="107.5" x2="55" y2="147.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="51" y="117.5" width="8" height="22.5" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="72.5" y1="95" x2="72.5" y2="135" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="68.5" y="102.5" width="8" height="25" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="90" y1="87.5" x2="90" y2="122.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="86" y="97.5" width="8" height="17.5" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="107.5" y1="100" x2="107.5" y2="137.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="103.5" y="107.5" width="8" height="22.5" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="125" y1="75" x2="125" y2="117.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="121" y="85" width="8" height="25" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="142.5" y1="60" x2="142.5" y2="105" stroke="#e11d3f" stroke-opacity="0.78" stroke-width="0.5"/>
+            <rect x="138.5" y="72.5" width="8" height="25" fill="#e11d3f" fill-opacity="0.78" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="160" y1="70" x2="160" y2="112.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="156" y="80" width="8" height="22.5" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="177.5" y1="52.5" x2="177.5" y2="97.5" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="173.5" y="62.5" width="8" height="25" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="195" y1="42.5" x2="195" y2="85" stroke="#e11d3f" stroke-opacity="0.78" stroke-width="0.5"/>
+            <rect x="191" y="52.5" width="8" height="25" fill="#e11d3f" fill-opacity="0.78" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="212.5" y1="47.5" x2="212.5" y2="95" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="208.5" y="60" width="8" height="25" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="230" y1="37.5" x2="230" y2="80" stroke="#e11d3f" stroke-opacity="0.78" stroke-width="0.5"/>
+            <rect x="226" y="47.5" width="8" height="25" fill="#e11d3f" fill-opacity="0.78" stroke="#050507" stroke-width="0.4"/>
+          
+            <line x1="247.5" y1="45" x2="247.5" y2="85" stroke="#f0ede6" stroke-opacity="0.42" stroke-width="0.5"/>
+            <rect x="243.5" y="57.5" width="8" height="17.5" fill="#f0ede6" fill-opacity="0.42" stroke="#050507" stroke-width="0.4"/>
+          
+      <path d="M 45 130 Q 130 105 165 85 T 265 55" fill="none" stroke="#4a82ff" stroke-width="0.6" stroke-opacity="0.7"/>
+    
+
+  <!-- Clear diagonal and header PLACEHOLDER stamps -->
+  <g transform="translate(160 100) rotate(-12)">
+    <rect x="-60" y="-11" width="120" height="22" fill="#050507" fill-opacity="0.72" stroke="#e11d3f" stroke-opacity="0.7" stroke-width="0.5" stroke-dasharray="2.5 1.5"/>
+    <text x="0" y="4" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#f0ede6" fill-opacity="0.86">PLACEHOLDER</text>
+  </g>
+
+  
+</svg>

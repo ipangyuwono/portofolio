@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="EARTH-03 INDUSTRIAL VISIT FINANCE PLATFORM Placeholder">
+  <defs>
+    <pattern id="grid-kas-kunjungan-industri-smk-cover-0" width="28.0" height="28.0" patternUnits="userSpaceOnUse">
+      <circle cx="14.0" cy="14.0" r="1.1" fill="#f0ede6" fill-opacity="0.14"/>
+    </pattern>
+    <radialGradient id="aura-kas-kunjungan-industri-smk-cover-0" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f0ede6" stop-opacity="0.26"/>
+      <stop offset="68%" stop-color="#09090f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="#050507"/>
+  <rect width="600" height="800" fill="url(#aura-kas-kunjungan-industri-smk-cover-0)"/>
+  <rect width="600" height="800" fill="url(#grid-kas-kunjungan-industri-smk-cover-0)"/>
+
+  
+      <rect x="103.1" y="160.0" width="393.8" height="480.0" fill="#0b0b10" fill-opacity="0.7" stroke="#f0ede6" stroke-opacity="0.35" stroke-width="0.9"/>
+      
+          <line x1="117.2" y1="210.0" x2="482.8" y2="210.0" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="126.6" y="232.0" width="121.9" height="18.0" fill="#f0ede6" fill-opacity="0.32"/>
+          <rect x="403.1" y="230.0" width="65.6" height="22.0" fill="#f0ede6" fill-opacity="0.25" stroke="#f0ede6" stroke-opacity="0.5"/>
+        
+          <line x1="117.2" y1="300.0" x2="482.8" y2="300.0" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="126.6" y="322.0" width="159.4" height="18.0" fill="#c2c0c9" fill-opacity="0.32"/>
+          <rect x="403.1" y="320.0" width="65.6" height="22.0" fill="#e11d3f" fill-opacity="0.25" stroke="#e11d3f" stroke-opacity="0.5"/>
+        
+          <line x1="117.2" y1="390.0" x2="482.8" y2="390.0" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="126.6" y="412.0" width="121.9" height="18.0" fill="#c2c0c9" fill-opacity="0.32"/>
+          <rect x="403.1" y="410.0" width="65.6" height="22.0" fill="#f0ede6" fill-opacity="0.25" stroke="#f0ede6" stroke-opacity="0.5"/>
+        
+          <line x1="117.2" y1="480.0" x2="482.8" y2="480.0" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="126.6" y="502.0" width="159.4" height="18.0" fill="#c2c0c9" fill-opacity="0.32"/>
+          <rect x="403.1" y="500.0" width="65.6" height="22.0" fill="#f0ede6" fill-opacity="0.25" stroke="#f0ede6" stroke-opacity="0.5"/>
+        
+          <line x1="117.2" y1="570.0" x2="482.8" y2="570.0" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.7"/>
+          <rect x="126.6" y="592.0" width="121.9" height="18.0" fill="#c2c0c9" fill-opacity="0.32"/>
+          <rect x="403.1" y="590.0" width="65.6" height="22.0" fill="#f0ede6" fill-opacity="0.25" stroke="#f0ede6" stroke-opacity="0.5"/>
+        
+    
+
+  <g transform="translate(300.0 400.0) rotate(-14)">
+    <rect x="-168.0" y="-30.0" width="336.0" height="60.0" fill="#050507" fill-opacity="0.78" stroke="#f0ede6" stroke-opacity="0.78" stroke-width="1.5" stroke-dasharray="8.0 5.0"/>
+    <text x="0" y="10.0" text-anchor="middle" font-family="monospace" font-size="30.0" font-weight="700" letter-spacing="6.0" fill="#f0ede6" fill-opacity="0.88">PLACEHOLDER</text>
+  </g>
+
+  <text x="36.0" y="46.0" font-family="monospace" font-size="14.0" font-weight="700" letter-spacing="3.0" fill="#f0ede6">EARTH-03 // SHARD COVER</text>
+  <text x="36.0" y="68.0" font-family="monospace" font-size="12.0" letter-spacing="2.0" fill="#c2c0c9">INDUSTRIAL VISIT FINANCE PLATFORM</text>
+</svg>

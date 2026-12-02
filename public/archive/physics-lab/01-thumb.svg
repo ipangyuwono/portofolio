@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Placeholder for EXPERIMENTAL PHYSICS Frame 01">
+  <defs>
+    <pattern id="grid-physics-lab-01" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.3" fill="#f0ede6" fill-opacity="0.16"/>
+    </pattern>
+    <radialGradient id="glow-physics-lab-01" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#e11d3f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0a0a10" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="#050507"/>
+  <rect width="320" height="200" fill="url(#glow-physics-lab-01)"/>
+  <rect width="320" height="200" fill="url(#grid-physics-lab-01)"/>
+
+  
+    <path d="M 35 110 C 90 45, 190 160, 285 85" fill="none" stroke="#e11d3f" stroke-opacity="0.22" stroke-width="0.5"/><path d="M 35 110 C 96.5 45, 183.5 160, 285 85" fill="none" stroke="#4a82ff" stroke-opacity="0.28" stroke-width="0.5"/><path d="M 35 110 C 103 45, 177 160, 285 85" fill="none" stroke="#e11d3f" stroke-opacity="0.33999999999999997" stroke-width="0.5"/><path d="M 35 110 C 109.5 45, 170.5 160, 285 85" fill="none" stroke="#4a82ff" stroke-opacity="0.4" stroke-width="0.5"/><path d="M 35 110 C 116 45, 164 160, 285 85" fill="none" stroke="#e11d3f" stroke-opacity="0.45999999999999996" stroke-width="0.5"/><path d="M 35 110 C 122.5 45, 157.5 160, 285 85" fill="none" stroke="#4a82ff" stroke-opacity="0.52" stroke-width="0.5"/><path d="M 35 110 C 129 45, 151 160, 285 85" fill="none" stroke="#e11d3f" stroke-opacity="0.58" stroke-width="0.5"/><path d="M 35 110 C 135.5 45, 144.5 160, 285 85" fill="none" stroke="#4a82ff" stroke-opacity="0.64" stroke-width="0.5"/>
+    <circle cx="160" cy="100" r="40" fill="none" stroke="#f0ede6" stroke-opacity="0.22" stroke-width="0.4" stroke-dasharray="2 1.5"/>
+    <circle cx="160" cy="100" r="2.3" fill="#e11d3f"/>
+    <line x1="160" y1="37.5" x2="160" y2="162.5" stroke="#f0ede6" stroke-opacity="0.2" stroke-width="0.3"/>
+  
+
+  <!-- Clear diagonal and header PLACEHOLDER stamps -->
+  <g transform="translate(160 100) rotate(-12)">
+    <rect x="-60" y="-11" width="120" height="22" fill="#050507" fill-opacity="0.72" stroke="#e11d3f" stroke-opacity="0.7" stroke-width="0.5" stroke-dasharray="2.5 1.5"/>
+    <text x="0" y="4" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#f0ede6" fill-opacity="0.86">PLACEHOLDER</text>
+  </g>
+
+  
+</svg>

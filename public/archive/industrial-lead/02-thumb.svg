@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Placeholder for LEADERSHIP &amp; FIELDWORK Frame 02">
+  <defs>
+    <pattern id="grid-industrial-lead-02" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.3" fill="#f0ede6" fill-opacity="0.16"/>
+    </pattern>
+    <radialGradient id="glow-industrial-lead-02" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#e11d3f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0a0a10" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="#050507"/>
+  <rect width="320" height="200" fill="url(#glow-industrial-lead-02)"/>
+  <rect width="320" height="200" fill="url(#grid-industrial-lead-02)"/>
+
+  
+      
+            <rect x="45" y="45" width="65" height="40" fill="#f0ede6" fill-opacity="0.06" stroke="#f0ede6" stroke-opacity="0.35" stroke-width="0.4"/>
+            <line x1="51" y1="56" x2="87.3" y2="56" stroke="#f0ede6" stroke-opacity="0.55" stroke-width="0.5"/>
+            <line x1="51" y1="63.5" x2="74.3" y2="63.5" stroke="#f0ede6" stroke-opacity="0.25" stroke-width="0.4"/>
+          
+            <rect x="127.5" y="45" width="65" height="40" fill="#e11d3f" fill-opacity="0.06" stroke="#e11d3f" stroke-opacity="0.6" stroke-width="0.4"/>
+            <line x1="133.5" y1="56" x2="169.8" y2="56" stroke="#e11d3f" stroke-opacity="0.55" stroke-width="0.5"/>
+            <line x1="133.5" y1="63.5" x2="156.8" y2="63.5" stroke="#f0ede6" stroke-opacity="0.25" stroke-width="0.4"/>
+          
+            <rect x="210" y="45" width="65" height="40" fill="#f0ede6" fill-opacity="0.06" stroke="#f0ede6" stroke-opacity="0.35" stroke-width="0.4"/>
+            <line x1="216" y1="56" x2="252.3" y2="56" stroke="#f0ede6" stroke-opacity="0.55" stroke-width="0.5"/>
+            <line x1="216" y1="63.5" x2="239.3" y2="63.5" stroke="#f0ede6" stroke-opacity="0.25" stroke-width="0.4"/>
+          
+            <rect x="45" y="105" width="105" height="45" fill="#f0ede6" fill-opacity="0.06" stroke="#f0ede6" stroke-opacity="0.35" stroke-width="0.4"/>
+            <line x1="51" y1="116" x2="113.3" y2="116" stroke="#f0ede6" stroke-opacity="0.55" stroke-width="0.5"/>
+            <line x1="51" y1="123.5" x2="92.3" y2="123.5" stroke="#f0ede6" stroke-opacity="0.25" stroke-width="0.4"/>
+          
+            <rect x="170" y="105" width="105" height="45" fill="#e11d3f" fill-opacity="0.06" stroke="#e11d3f" stroke-opacity="0.35" stroke-width="0.4"/>
+            <line x1="176" y1="116" x2="238.3" y2="116" stroke="#e11d3f" stroke-opacity="0.55" stroke-width="0.5"/>
+            <line x1="176" y1="123.5" x2="217.3" y2="123.5" stroke="#f0ede6" stroke-opacity="0.25" stroke-width="0.4"/>
+          
+      <path d="M 110 65 L 127.5 65 M 192.5 65 L 210 65 M 160 85 L 160 95 L 97.5 95 L 97.5 105 M 160 95 L 222.5 95 L 222.5 105" fill="none" stroke="#4a82ff" stroke-opacity="0.6" stroke-width="0.5"/>
+      <circle cx="160" cy="95" r="1.5" fill="#e11d3f"/>
+    
+
+  <!-- Clear diagonal and header PLACEHOLDER stamps -->
+  <g transform="translate(160 100) rotate(-12)">
+    <rect x="-60" y="-11" width="120" height="22" fill="#050507" fill-opacity="0.72" stroke="#e11d3f" stroke-opacity="0.7" stroke-width="0.5" stroke-dasharray="2.5 1.5"/>
+    <text x="0" y="4" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#f0ede6" fill-opacity="0.86">PLACEHOLDER</text>
+  </g>
+
+  
+</svg>

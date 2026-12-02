@@ -1,0 +1,2 @@
+/* Japanese glyphs only ship with the /ja route; the browser fetches just the unicode-range slices it needs. */
+@import "@fontsource-variable/noto-sans-jp/index.css";

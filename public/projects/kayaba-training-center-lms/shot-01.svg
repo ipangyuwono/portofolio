@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="EARTH-02 TRAINING CENTER INTEGRATED LMS Placeholder">
+  <defs>
+    <pattern id="grid-kayaba-training-center-lms-shot-1" width="37.3" height="37.3" patternUnits="userSpaceOnUse">
+      <circle cx="18.7" cy="18.7" r="1.5" fill="#f0ede6" fill-opacity="0.14"/>
+    </pattern>
+    <radialGradient id="aura-kayaba-training-center-lms-shot-1" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#4a82ff" stop-opacity="0.26"/>
+      <stop offset="68%" stop-color="#09090f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="800" fill="#050507"/>
+  <rect width="1280" height="800" fill="url(#aura-kayaba-training-center-lms-shot-1)"/>
+  <rect width="1280" height="800" fill="url(#grid-kayaba-training-center-lms-shot-1)"/>
+
+  
+      <line x1="340.0" y1="250.0" x2="640.0" y2="400.0" stroke="#4a82ff" stroke-width="2.5" stroke-opacity="0.55"/><line x1="940.0" y1="250.0" x2="640.0" y2="400.0" stroke="#4a82ff" stroke-width="2.5" stroke-opacity="0.55"/><line x1="340.0" y1="550.0" x2="640.0" y2="400.0" stroke="#4a82ff" stroke-width="2.5" stroke-opacity="0.55"/><line x1="940.0" y1="550.0" x2="640.0" y2="400.0" stroke="#4a82ff" stroke-width="2.5" stroke-opacity="0.55"/>
+      <line x1="340.0" y1="250.0" x2="940.0" y2="250.0" stroke="#f0ede6" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="8.0 5.0"/>
+      <line x1="340.0" y1="550.0" x2="940.0" y2="550.0" stroke="#f0ede6" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="8.0 5.0"/>
+      
+            <rect x="255.0" y="198.0" width="170.0" height="104.0" fill="#0b0b12" fill-opacity="0.85" stroke="#f0ede6" stroke-opacity="0.65" stroke-width="2.0"/>
+            <circle cx="340.0" cy="250.0" r="6.0" fill="#4a82ff"/>
+          
+            <rect x="855.0" y="198.0" width="170.0" height="104.0" fill="#0b0b12" fill-opacity="0.85" stroke="#4a82ff" stroke-opacity="0.65" stroke-width="2.0"/>
+            <circle cx="940.0" cy="250.0" r="6.0" fill="#4a82ff"/>
+          
+            <rect x="255.0" y="498.0" width="170.0" height="104.0" fill="#0b0b12" fill-opacity="0.85" stroke="#f0ede6" stroke-opacity="0.65" stroke-width="2.0"/>
+            <circle cx="340.0" cy="550.0" r="6.0" fill="#4a82ff"/>
+          
+            <rect x="855.0" y="498.0" width="170.0" height="104.0" fill="#0b0b12" fill-opacity="0.85" stroke="#f0ede6" stroke-opacity="0.65" stroke-width="2.0"/>
+            <circle cx="940.0" cy="550.0" r="6.0" fill="#4a82ff"/>
+          
+            <rect x="535.0" y="348.0" width="210.0" height="104.0" fill="#4a82ff" fill-opacity="0.24" stroke="#f0ede6" stroke-opacity="0.65" stroke-width="2.0"/>
+            <circle cx="640.0" cy="400.0" r="6.0" fill="#4a82ff"/>
+          
+    
+
+  <g transform="translate(640.0 400.0) rotate(-14)">
+    <rect x="-358.4" y="-40.0" width="716.8" height="80.0" fill="#050507" fill-opacity="0.78" stroke="#4a82ff" stroke-opacity="0.78" stroke-width="2.0" stroke-dasharray="10.7 6.7"/>
+    <text x="0" y="13.3" text-anchor="middle" font-family="monospace" font-size="40.0" font-weight="700" letter-spacing="8.0" fill="#f0ede6" fill-opacity="0.88">PLACEHOLDER</text>
+  </g>
+
+  <text x="48.0" y="61.3" font-family="monospace" font-size="18.7" font-weight="700" letter-spacing="4.0" fill="#4a82ff">EARTH-02 // SCREENSHOT 01</text>
+  <text x="48.0" y="90.7" font-family="monospace" font-size="16.0" letter-spacing="2.7" fill="#c2c0c9">MULTI-DATABASE DIVISIONAL ROUTER</text>
+</svg>
